@@ -8,7 +8,7 @@ It solves the core problem that led to the creation of Prime Numbers:
 
 ***
 
-### The Solution
+#### <mark style="color:purple;">The Solution</mark>
 
 PrimeStaking makes XDC staking:
 
@@ -19,7 +19,7 @@ PrimeStaking makes XDC staking:
 
 ***
 
-### Key Metrics
+#### <mark style="color:purple;">Key Metrics</mark>
 
 * **$6.25M TVL** (DefiLlama verified)
 * **Audited by QuillAudits**
@@ -27,7 +27,7 @@ PrimeStaking makes XDC staking:
 
 ***
 
-### Get Started
+#### <mark style="color:purple;">Get Started</mark>
 
 [→ **Launch PrimeStaking**](https://primestaking.xyz/)
 
