@@ -4,7 +4,7 @@ PrimeStaking is a **non-custodial liquid staking protocol** built on the **XDC N
 
 It solves the core problem that led to the creation of Prime Numbers:
 
-> Native XDC staking requires **10,000,000 XDC** (\~$320,000) to run a masternode, along with a **1-month unbonding period**.
+> Native XDC staking requires **10,000,000 XDC** (\~$300,000) to run a masternode, along with a **1-month unbonding period**.
 
 ***
 
@@ -29,8 +29,6 @@ PrimeStaking makes XDC staking:
 
 ### Get Started
 
-→ **Launch PrimeStaking**\
-https://primestaking.xyz
+[→ **Launch PrimeStaking**](https://primestaking.xyz/)
 
-→ **Full Technical Documentation**\
-https://docs.primestaking.xyz
+[→ **Full Technical Documentation**](https://docs.primestaking.xyz/)<br>
