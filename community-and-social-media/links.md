@@ -1,6 +1,8 @@
-# Links
+---
+description: Community & Social Media
+---
 
-## Community & Social Media
+# Links
 
 The Prime Numbers community is primarily active on **X** and **Telegram**.
 
@@ -8,9 +10,9 @@ All official announcements, product updates, and governance proposals are publis
 
 ***
 
-### Official Channels
+### <mark style="color:purple;">Official Channels</mark>
 
-#### X (Twitter)
+#### <mark style="color:purple;">X (Twitter)</mark>
 
 Primary channel for announcements, product updates, and ecosystem news.
 
@@ -19,7 +21,7 @@ Primary channel for announcements, product updates, and ecosystem news.
 
 ***
 
-#### Telegram: Community Chat
+#### <mark style="color:purple;">Telegram: Community Chat</mark>
 
 Main community hub for:
 
@@ -31,7 +33,7 @@ Main community hub for:
 
 ***
 
-#### Telegram: Announcements
+#### <mark style="color:purple;">Telegram: Announcements</mark>
 
 Official broadcast channel for:
 
@@ -42,7 +44,7 @@ Official broadcast channel for:
 
 ***
 
-#### Medium
+#### <mark style="color:purple;">Medium</mark>
 
 Long-form content including:
 
@@ -53,7 +55,7 @@ Long-form content including:
 
 ***
 
-#### YouTube
+#### <mark style="color:purple;">YouTube</mark>
 
 Video content such as:
 
@@ -65,7 +67,7 @@ Video content such as:
 
 ***
 
-#### LinkedIn
+#### <mark style="color:purple;">LinkedIn</mark>
 
 Company updates and professional announcements.
 
@@ -73,12 +75,12 @@ Company updates and professional announcements.
 
 ***
 
-#### Discord
+#### <mark style="color:purple;">Discord</mark>
 
 [→ https://discord.gg/primenumbers](https://discord.gg/gWnK4vTV)
 
 ***
 
-#### GitHub
+#### <mark style="color:purple;">GitHub</mark>
 
 [→ https://github.com/PrimeNumbersLabs](https://github.com/PrimeNumbersLabs)

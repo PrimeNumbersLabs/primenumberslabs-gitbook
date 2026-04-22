@@ -39,6 +39,6 @@ Within PrimeFi, Stargate enables:
 
 #### <mark style="color:purple;">Learn More</mark>
 
-→ https://stargate.finance
+→ [https://stargate.finance](https://stargate.finance/)
 
-→ Technical details: see **Integrations** section
+→ Technical details: [click here ](https://docs.primenumbers.xyz/partners-and-collaborators/stargate-finance)

@@ -1,16 +1,16 @@
-# Audits - Prime Numbers Labs Ecosystem
+# Audits - Prime Numbers Ecosystem
 
 > Last updated: Feb 2026
 
 ***
 
-### Overview
+### <mark style="color:purple;">Overview</mark>
 
 Independent audits safeguard the ecosystem’s **security**, **transparency**, and **community trust**. Every Prime Numbers component undergoes a thorough review both before and after deployment.
 
 ***
 
-### Audit Summary
+### <mark style="color:purple;">Audit Summary</mark>
 
 | Module / Contract        | Auditor                                                       | Status      | Date (completed / started) | Report / Reference                                                                                 |
 | ------------------------ | ------------------------------------------------------------- | ----------- | -------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -23,7 +23,7 @@ Independent audits safeguard the ecosystem’s **security**, **transparency**, a
 
 ***
 
-### Published reports
+### <mark style="color:purple;">Published reports</mark>
 
 | Module                        | Auditor        | Date        | Link        |
 | ----------------------------- | -------------- | ----------- | ----------- |
@@ -35,7 +35,7 @@ Independent audits safeguard the ecosystem’s **security**, **transparency**, a
 
 ***
 
-### Audits in progress
+### <mark style="color:purple;">Audits in progress</mark>
 
 | Module                      | Auditor     | Status      | Notes   |
 | --------------------------- | ----------- | ----------- | ------- |
