@@ -1,6 +1,6 @@
 # LayerZero
 
-### Overview
+#### <mark style="color:purple;">Overview</mark>
 
 **LayerZero** is the omnichain messaging protocol that powers:
 
@@ -17,7 +17,7 @@ This is achieved through its **Ultra Light Node (ULN)** infrastructure, enabling
 
 ***
 
-### How Prime Numbers Uses LayerZero
+#### <mark style="color:purple;">How Prime Numbers Uses LayerZero</mark>
 
 Prime Numbers integrates LayerZero across multiple layers of the ecosystem:
 
@@ -27,7 +27,7 @@ Prime Numbers integrates LayerZero across multiple layers of the ecosystem:
 
 ***
 
-### Recognition
+#### <mark style="color:purple;">Recognition</mark>
 
 Daniel de Witte, CPO of Prime Numbers, achieved:
 
@@ -36,7 +36,7 @@ Daniel de Witte, CPO of Prime Numbers, achieved:
 
 ***
 
-### Learn More
+#### <mark style="color:purple;">Learn More</mark>
 
 → https://layerzero.network
 

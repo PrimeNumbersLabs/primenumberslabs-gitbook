@@ -1,45 +1,45 @@
+---
+description: 2026. Scaling and Compliance
+---
+
 # Current & Upcoming
 
-### 2026. Scaling and Compliance
-
-***
-
-### PrimeFi: Omnichain Lending & Borrowing
+### <mark style="color:purple;">PrimeFi: Omnichain Lending & Borrowing</mark>
 
 * Upgrade of incentivized lending contracts
 * Launch of Prime Point System (PPS)
 * New interface modules
 * Referral program
 
-#### Omnichain Expansion
+#### <mark style="color:purple;">Omnichain Expansion</mark>
 
 * Omnichain Collateral: use collateral on Chain A to borrow on Chains B/C
 * Omnichain Repay and new cross-chain utilities
 * Core contract integration with Aave v3
 
-#### NFT Integration
+#### <mark style="color:purple;">NFT Integration</mark>
 
 * NFT integration within PrimeFi (Phase 1)
-* Targeted for Q1–Q2 2026
+* Targeted for Q4 2026
 
 ***
 
-### PrimeStaking: NFT Staking & Liquid Staking
+#### <mark style="color:purple;">PrimeStaking: NFT Staking & Liquid Staking</mark>
 
 * New staking interface
 * Non-Human Custody (fully decentralized custody without human intervention)
-* Targeted for Q1 2026
+* Targeted for Q2 2026
 
 ***
 
-### PrimePort: EVM NFT Marketplace
+#### <mark style="color:purple;">PrimePort: EVM NFT Marketplace</mark>
 
-* Integration of Omnichain NFTs (ONFT standard)
-* Timeline: Q4 2025 → Q1 2026
+* Integration of Omnichain NFTs (ONFT standard)&#x20;
+* Timeline:  Q1 2026
 
 ***
 
-### Compliance & Regulation
+#### <mark style="color:purple;">Compliance & Regulation</mark>
 
 * VARA License application
 * Real-World Assets (RWAs) integration
@@ -47,7 +47,7 @@
 
 ***
 
-### Note
+#### <mark style="color:purple;">Note</mark>
 
 All timelines are subject to adjustment based on:
 

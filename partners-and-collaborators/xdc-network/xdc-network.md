@@ -4,7 +4,7 @@ description: Initial Network
 
 # Deep Dive
 
-\ <mark style="color:purple;">**Partnership Between XDC Network and Prime Numbers Labs**</mark>
+#### &#x20;<mark style="color:purple;">**Partnership Between XDC Network and Prime Numbers Labs**</mark>
 
 <figure><img src="../../.gitbook/assets/XDC-Primary-Color-Logo.png" alt=""><figcaption></figcaption></figure>
 
@@ -117,4 +117,4 @@ Its positioning at the intersection of **institutional finance and blockchain** 
 
 ### <mark style="color:purple;">Learn More</mark>
 
-→ https://xdc.network
+→ [https://xdc.network](https://xdc.network/)

@@ -10,7 +10,9 @@ LayerZero is an **omnichain interoperability protocol** that enables seamless an
 
 Currently, **LayerZero supports over 70 blockchain networks**, including **Ethereum, Binance Smart Chain, Avalanche, Polygon, and more**. The company has raised **over $260 million** across three funding rounds, backed by top-tier investors such as **Andreessen Horowitz, Sequoia Capital, and Coinbase Ventures**. This strong financial and technical backing positions LayerZero as a leading player in the **blockchain interoperability space**, driving the future of cross-chain connectivity.
 
+{% hint style="info" %}
 [**https://layerzero.network/**](https://layerzero.network/)
+{% endhint %}
 
 #### <mark style="color:purple;">**Benefits for PrimeFi**</mark>
 

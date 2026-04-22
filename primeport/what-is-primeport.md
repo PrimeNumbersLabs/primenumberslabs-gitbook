@@ -6,7 +6,7 @@ It enables the creation, buying, selling, and auctioning of NFTs across **EVM-co
 
 ***
 
-### Overview
+#### <mark style="color:purple;">Overview</mark>
 
 PrimePort combines standard NFT marketplace functionality with a core role inside the Prime Numbers ecosystem:
 
@@ -16,17 +16,15 @@ PrimePort combines standard NFT marketplace functionality with a core role insid
 
 ***
 
-### Market Position
+#### <mark style="color:purple;">Market Position</mark>
 
 * Live since **2022**
 * The **leading NFT marketplace on XDC** by volume
 
 ***
 
-### Get Started
+#### <mark style="color:purple;">Get Started</mark>
 
-→ **Launch PrimePort**\
-https://primeport.xyz
+→ [**Launch PrimePort**](https://primeport.xyz/)
 
-→ **Full Technical Documentation**\
-PrimePort Docs
+→ [**Full Technical Documentation**](https://docs.primeport.xyz/)<br>

@@ -1,6 +1,6 @@
 # Past Development
 
-### 2021: Genesis
+### <mark style="color:purple;">2021: Genesis</mark>
 
 The original concept for **Prime Numbers** was born.
 
@@ -11,7 +11,7 @@ The original concept for **Prime Numbers** was born.
 
 ***
 
-### 2022: Building the Foundation
+### <mark style="color:purple;">2022: Building the Foundation</mark>
 
 * PrimePort v0: first NFT marketplace on XDC Network launched
 * XDC Staking v0: initial staking system introduced
@@ -20,7 +20,7 @@ The original concept for **Prime Numbers** was born.
 
 ***
 
-### 2023: Expanding and Innovating
+### <mark style="color:purple;">2023: Expanding and Innovating</mark>
 
 * PRFI Staking v3: enhanced features and reward mechanics
 * PrimePort v1 & v2: major marketplace upgrades
@@ -29,29 +29,29 @@ The original concept for **Prime Numbers** was born.
 
 ***
 
-### 2024: Infrastructure and Token Rebuild
+### <mark style="color:purple;">2024: Infrastructure and Token Rebuild</mark>
 
-#### Q1–Q2 2024
+#### <mark style="color:purple;">Q1–Q2 2024</mark>
 
 * PRFI Staking v3 and XDC Staking v2
 * Staking Interface v3
 
-#### Q3 2024
+#### <mark style="color:purple;">Q3 2024</mark>
 
 * Tokenomics rebuild
 * Vaults and liquid staking architecture introduced
 * PrimeFi Testnet launch
 
-#### Q4 2024
+#### <mark style="color:purple;">Q4 2024</mark>
 
 * PRNT → PRFI token migration
 * PrimeFi incentivized testnet campaign
 
 ***
 
-### 2025: Launch and Expansion
+### <mark style="color:purple;">2025: Launch and Expansion</mark>
 
-#### Q1 2025
+#### <mark style="color:purple;">Q1 2025</mark>
 
 * $1.2M private round raised from angel investors
 * PRFI adopted as OFT standard (LayerZero)
@@ -65,18 +65,18 @@ The original concept for **Prime Numbers** was born.
 * PrimeFi Mainnet launch
 * Immunefi bug bounty program announced
 
-#### Q2 2025
+#### <mark style="color:purple;">Q2 2025</mark>
 
 * PrimeFi new interface release
 * Integration with PRFI NFTs
 * Hyperliquid HyperEVM integration
 
-#### Q3 2025
+#### <mark style="color:purple;">Q3 2025</mark>
 
 * PRFI NFT Boosts activation
 * PrimeStaking interface with analytics
 
-#### Q4 2025
+#### <mark style="color:purple;">Q4 2025</mark>
 
 * Integration with XDC Network (deployment and production)
 * Launch of in-house analytics (TVL, Borrow, Utilization, Users)

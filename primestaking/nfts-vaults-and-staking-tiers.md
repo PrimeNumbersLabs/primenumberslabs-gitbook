@@ -1,14 +1,14 @@
 # NFTs Vaults & Staking Tiers
 
-## PrimeStaking Vault System
+#### <mark style="color:purple;">PrimeStaking Vault System</mark>
 
 PrimeStaking uses **NFT vaults** as the primary staking interface, the same mechanism that powers the **$PRFI ecosystem revenue system**.
 
-### - Types of NFT Vaults
+#### <mark style="color:purple;">- Types of NFT Vaults</mark>
 
 There are two types of NFT vaults in PrimeStaking:
 
-#### 1️⃣ XDC NFTs
+#### <mark style="color:purple;">1️⃣ XDC NFTs</mark>
 
 Stake `psXDC` inside an **XDC NFT** to earn **XDC rewards from masternodes**.
 
@@ -23,7 +23,7 @@ The NFT represents your staking position and makes it fully transferable.
 
 ***
 
-#### 2️⃣ PRFI NFTs
+#### <mark style="color:purple;">2️⃣ PRFI NFTs</mark>
 
 Stake `$PRFI` inside a **PRFI NFT** to earn rewards from across the entire ecosystem:
 
@@ -33,7 +33,7 @@ Stake `$PRFI` inside a **PRFI NFT** to earn rewards from across the entire ecosy
 
 ***
 
-### Tier System (PRFI NFTs)
+#### <mark style="color:purple;">Tier System (PRFI NFTs)</mark>
 
 PRFI NFTs use a **tier-based reward system**:
 
@@ -42,7 +42,7 @@ PRFI NFTs use a **tier-based reward system**:
 
 ***
 
-### Why NFTs as Vaults?
+#### <mark style="color:purple;">Why NFTs as Vaults?</mark>
 
 Traditional staking systems:
 
@@ -51,7 +51,7 @@ Traditional staking systems:
 
 PrimeStaking changes this by using NFTs.
 
-#### With NFT Vaults:
+#### <mark style="color:purple;">With NFT Vaults:</mark>
 
 * Staking positions become **tradable assets**
 * They can be:
@@ -64,6 +64,6 @@ All **without losing yield generation**.
 
 ***
 
-### Core Innovation
+#### <mark style="color:purple;">Core Innovation</mark>
 
 This NFT-based staking model was the **original innovation** that started the entire **Prime Numbers ecosystem**.

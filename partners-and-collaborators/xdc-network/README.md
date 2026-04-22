@@ -1,6 +1,6 @@
 # XDC Network
 
-### Overview
+#### <mark style="color:purple;">Overview</mark>
 
 **XDC Network** is the primary blockchain on which Prime Numbers was built.
 
@@ -8,7 +8,7 @@ It is a hybrid blockchain that combines **public and private ledger capabilities
 
 ***
 
-### Key Characteristics
+#### <mark style="color:purple;">Key Characteristics</mark>
 
 * 2,000 transactions per second
 * Near-zero transaction fees
@@ -17,7 +17,7 @@ It is a hybrid blockchain that combines **public and private ledger capabilities
 
 ***
 
-### Strategic Partnership
+#### <mark style="color:purple;">Strategic Partnership</mark>
 
 The partnership with XDC Network was established in **2022**, when Prime Numbers Labs moved to Dubai.
 
@@ -26,7 +26,7 @@ The partnership with XDC Network was established in **2022**, when Prime Numbers
 
 ***
 
-### Ecosystem Contribution
+#### <mark style="color:purple;">Ecosystem Contribution</mark>
 
 Prime Numbers has developed the full public DeFi stack on XDC, including:
 
@@ -38,6 +38,6 @@ Prime Numbers has developed the full public DeFi stack on XDC, including:
 
 ***
 
-### Learn More
+#### <mark style="color:purple;">Learn More</mark>
 
-→ https://xdc.network
+→ [https://xdc.network](https://xdc.network/)

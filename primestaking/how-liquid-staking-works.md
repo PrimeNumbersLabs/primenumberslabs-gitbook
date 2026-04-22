@@ -1,12 +1,12 @@
 # How Liquid Staking Works
 
-### <mark style="color:purple;">psXDC: Liquid Staking Token</mark>
+#### <mark style="color:purple;">psXDC: Liquid Staking Token</mark>
 
 When you stake XDC through PrimeStaking, you receive **psXDC** in return, a liquid derivative token that represents your staked position at a **1:1 ratio**.
 
 ***
 
-## <mark style="color:purple;">How It Works</mark>
+#### <mark style="color:purple;">How It Works</mark>
 
 psXDC mirrors your staked XDC while remaining fully liquid.
 
@@ -14,7 +14,7 @@ XDC → stake → receive psXDC (1:1)
 
 ***
 
-### <mark style="color:purple;">What You Can Do with psXDC</mark>
+#### <mark style="color:purple;">What You Can Do with psXDC</mark>
 
 psXDC is not locked. You can:
 
@@ -25,7 +25,7 @@ psXDC is not locked. You can:
 
 ***
 
-### <mark style="color:purple;">Unstaking</mark>
+#### <mark style="color:purple;">Unstaking</mark>
 
 When you want to exit your position:
 
@@ -37,7 +37,7 @@ The unstaking process follows the **standard XDC Network unbonding period**.
 
 ***
 
-### <mark style="color:purple;">Under the Hood</mark>
+#### <mark style="color:purple;">Under the Hood</mark>
 
 PrimeStaking aggregates user deposits and delegates them to **XDC Network masternodes**.
 

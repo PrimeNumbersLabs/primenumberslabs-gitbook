@@ -1,6 +1,6 @@
 # Chainlink
 
-### <mark style="color:purple;">Overview</mark>
+#### <mark style="color:purple;">Overview</mark>
 
 **Chainlink** provides the decentralized price oracle infrastructure used by **PrimeFi** to calculate:
 
@@ -9,7 +9,7 @@
 
 ***
 
-### <mark style="color:purple;">Why It Matters</mark>
+#### <mark style="color:purple;">Why It Matters</mark>
 
 Chainlink Price Feeds aggregate data from multiple premium sources, ensuring:
 
@@ -23,7 +23,7 @@ This is critical for a lending protocol, where:
 
 ***
 
-### <mark style="color:purple;">Role in PrimeFi</mark>
+#### <mark style="color:purple;">Role in PrimeFi</mark>
 
 Within PrimeFi, Chainlink enables:
 
@@ -33,8 +33,8 @@ Within PrimeFi, Chainlink enables:
 
 ***
 
-### <mark style="color:purple;">Learn More</mark>
+#### <mark style="color:purple;">Learn More</mark>
 
-→ https://chain.link
+→ [https://chain.link](https://chain.link/)
 
-→ Technical details: see **Integrations** section
+→ Technical details: [click here](https://docs.primenumbers.xyz/partners-and-collaborators/chainlink)
