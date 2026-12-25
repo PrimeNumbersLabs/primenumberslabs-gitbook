@@ -61,7 +61,7 @@ The original concept for **Prime Numbers** was born.
 
 * PRFI launched as a LayerZero omnichain token (OFT)
 * NFTs migrated to the omnichain NFT standard (ONFT)
-* Audits completed: XDC Staking and PRFI (QuillAudits), PrimeFi (PeckShield), PrimeFi AI audit (QuillAudits)
+* Audits completed: XDC Staking and PRFI (QuillAudits), PrimeFi (PeckShield), PrimeFi rewards controller (QuillAudits)
 
 #### <mark style="color:purple;">Q3 2025</mark>
 
