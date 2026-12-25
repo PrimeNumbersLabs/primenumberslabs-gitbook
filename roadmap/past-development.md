@@ -54,30 +54,31 @@ The original concept for **Prime Numbers** was born.
 #### <mark style="color:purple;">Q1 2025</mark>
 
 * $1.2M private round raised from angel investors
-* PRFI adopted as OFT standard (LayerZero)
-* PRFI public sale and Token Generation Event (TGE)
-* PRFI listed on Hyperliquid L1
-* Full audits completed:
-  * PrimeFi (PeckShield)
-  * $PRFI (QuillAudits)
-  * XDC Staking (QuillAudits)
-* PRFI NFTs airdrop
-* PrimeFi Mainnet launch
-* Immunefi bug bounty program announced
+* PRFI ticker acquired on Hyperliquid L1
+* PrimeFi pre-audit by Gerard Persoon
 
 #### <mark style="color:purple;">Q2 2025</mark>
 
-* PrimeFi new interface release
-* Integration with PRFI NFTs
-* Hyperliquid HyperEVM integration
+* PRFI launched as a LayerZero omnichain token (OFT)
+* NFTs migrated to the omnichain NFT standard (ONFT)
+* Audits completed: XDC Staking and PRFI (QuillAudits), PrimeFi (PeckShield), PrimeFi AI audit (QuillAudits)
 
 #### <mark style="color:purple;">Q3 2025</mark>
 
-* PRFI NFT Boosts activation
-* PrimeStaking interface with analytics
+* PrimeFi mainnet launch on Base and HyperEVM
 
 #### <mark style="color:purple;">Q4 2025</mark>
 
-* Integration with XDC Network (deployment and production)
-* Launch of in-house analytics (TVL, Borrow, Utilization, Users)
-* Custody contracts audited by Nethermind Security
+* PrimeFi launch on the XDC Network
+* In-house analytics for PrimeFi
+
+***
+
+### <mark style="color:purple;">2026: Rebuilding PrimeFi</mark>
+
+* **March:** custody contracts reviewed by Nethermind Security
+* **September:** deposit rates capped at 15% APY on PrimeFi v2 on XDC
+* **October:** PRFI rewards on PrimeFi v2 ended
+* **November:** PrimeFi v3 available on five testnets
+* **December:** the rate cap extended to Base and HyperEVM, and PrimeFi v2 became withdraw-only
+* **December:** XDC Markets, PrimeXDC Nodes and PrimeXDC Wallet retired

@@ -1,32 +1,18 @@
 # Built by Prime Numbers Labs
 
-Prime Numbers is designed, built, and operated by **Prime Numbers Labs**, a Web3 product engineering studio founded in 2021 and headquartered in Dubai.
+Prime Numbers Labs designs, builds and runs every product in these docs. The team was founded in 2021 and is based in Dubai.
 
-***
+## Work for other teams
 
-### <mark style="color:purple;">Overview</mark>
+We also build for chains, protocols and companies:
 
-Prime Numbers Labs is responsible for the full development and operation of the ecosystem.
+* **Protocol engineering:** lending, liquid staking, rewards and cross-chain systems for EVM networks
+* **Smart contracts:** Solidity from specification to deployment, with tests, audit preparation and fixes
+* **Web3 apps:** frontends, backends, indexers and wallet integration
+* **NFT platforms:** marketplaces, auctions, collections, and NFTs that hold a stake
+* **Nodes and validators:** deployment, monitoring dashboards and reward tracking
 
-* All protocols are live and audited
-* $10M+ in deployed TVL
-* Active across four blockchain networks
+## Contact
 
-***
-
-### <mark style="color:purple;">Capabilities</mark>
-
-Beyond its own ecosystem, Prime Numbers Labs builds infrastructure for:
-
-* Blockchain networks
-* DeFi protocols
-* Enterprises
-* External clients requiring production-grade systems
-
-The focus is on delivering **scalable, secure, and fully operational DeFi infrastructure**.
-
-***
-
-### <mark style="color:purple;">Learn More</mark>
-
-→ https://primenumberslabs.com
+* Website: [primenumberslabs.com](https://primenumberslabs.com)
+* Email: [admin@primenumbers.xyz](mailto:admin@primenumbers.xyz)

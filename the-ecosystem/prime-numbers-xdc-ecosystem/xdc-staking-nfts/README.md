@@ -2,14 +2,13 @@
 
 ## <mark style="color:purple;">Introduction to XDC Staking NFTs</mark>
 
-XDC Staking NFTs are gamified staking vaults on the XDC Network. Each NFT holds **psXDC** (not raw XDC) and earns XDC rewards based on its rarity and level, offering higher yields than standard liquid staking. The collection has 5,557 NFTs (5,542 generative + 15 handcrafted).
+XDC Staking NFTs are staking vaults on the XDC Network. Each NFT holds **psXDC** (not raw XDC) and shares XDC rewards based on its rarity and level. The original collection had 5,557 NFTs (5,542 generative and 15 handcrafted). After merges and burns, 1,986 were in circulation on 25 December 2026.
 
 | | |
 | --- | --- |
 | **Token staked** | psXDC |
 | **Rewards paid in** | XDC |
-| **Base APY** | ~4.75% (staked, unlocked) |
-| **Max APY** | Up to 6% (staked + 1-year lock) |
+| **Reward rate** | Variable and not guaranteed. Check [PrimeStaking](https://primestaking.xyz/) for the current rate. |
 | **Max stake per NFT** | 100,000 psXDC |
 | **Marketplace** | [PrimePort](https://primeport.xyz) |
 
@@ -21,7 +20,8 @@ For full documentation, see [PrimeStaking Docs](https://docs.primestaking.xyz/pr
 
 | | |
 | --- | --- |
-| **Contract** | [xdc9d458330e458f11fd1ce7e44b3a66568af8076a0](https://xdcscan.com/address/xdc9d458330e458f11fd1ce7e44b3a66568af8076a0) |
+| **Current contract (v3)** | [0xf3eB62F0Daf98ab65f0696630621A6ecECDB898E](https://xdcscan.com/address/0xf3eB62F0Daf98ab65f0696630621A6ecECDB898E) |
+| **Old contract (v2)** | 0x9d458330e458f11fd1ce7e44b3a66568af8076a0. It has no NFTs left, so don't use it. |
 
 ### <mark style="color:blue;">Handmade Prime Numbers NFTs</mark>
 

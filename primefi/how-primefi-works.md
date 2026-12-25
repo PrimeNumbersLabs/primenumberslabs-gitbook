@@ -1,56 +1,29 @@
 # How PrimeFi Works
 
-PrimeFi follows the standard lending and borrowing model used by protocols like Aave, but extends it across **multiple chains simultaneously**.
+PrimeFi uses the same pool model as Aave: depositors supply assets to a pool, and borrowers take loans from it against collateral.
 
-***
+{% hint style="warning" %}
+**PrimeFi v2 has been withdraw-only since 23 December 2026.** You can withdraw what is available and repay at any time. New deposits and borrows open again with PrimeFi v3, planned for March 2027. We will cover every v2 deposit before v3 launches. See [Market Status](https://docs.primefi.xyz/security/market-status).
+{% endhint %}
 
-#### <mark style="color:purple;">Lend</mark>
+## Depositors
 
-Users can deposit supported assets into PrimeFi liquidity pools.
+* Deposits earn a variable rate paid by borrowers. On v2 it is capped at 15% APY.
+* You can withdraw up to the liquidity available in the pool. More becomes available as loans are repaid.
+* The protocol keeps part of the interest. See [PrimeFi Fees](../the-ecosystem/ecosystem-fees/ecosystem-fees.md).
 
-* Earn variable APY paid by borrowers
-* 90% of borrowing fees go to lenders
-* 10% goes to:
-  * Protocol treasury
-  * PRFI NFT holders
+## Borrowers
 
-***
+* Every loan needs collateral worth more than the loan.
+* You can repay at any time, in full or in part.
+* The Health Factor shows how close a loan is to liquidation. On v2, repaying is the way to raise it.
 
-#### <mark style="color:purple;">Borrow</mark>
+## Liquidations
 
-Users can borrow against deposited collateral.
+A position with a Health Factor below 1 can be liquidated by anyone. The liquidator repays part of the loan and receives collateral plus half of the liquidation bonus. The protocol receives the other half.
 
-* Deposit collateral on any supported chain
-* Borrow on the same chain or a different one
-* Loan-to-value (LTV) ratios vary by asset
-* Parameters are governed by $PRFI holders
+## Cross-chain
 
-***
+v2 could deliver a loan on a different network from the collateral, using Stargate and LayerZero. That closed together with v2 borrows.
 
-#### <mark style="color:purple;">Liquidations</mark>
-
-If a position falls below the required threshold, it becomes eligible for liquidation.
-
-* Any user can trigger a liquidation
-* 15% liquidation fee applied
-* Fee distribution:
-  * 50% → Liquidator
-  * 50% → Protocol
-
-***
-
-#### <mark style="color:purple;">Cross-Chain Architecture</mark>
-
-PrimeFi uses LayerZero to synchronize positions across chains.
-
-* Collateral and loan states are communicated cross-chain
-* Users interact with a single unified interface
-* Cross-chain complexity is handled at the protocol level
-
-***
-
-#### <mark style="color:purple;">Additional Parameters</mark>
-
-Supported assets, LTV ratios, and chain-specific configurations are maintained in the full documentation.
-
-[→ https://docs.primefi.xyz](https://docs.primefi.xyz/)
+[Read the full PrimeFi docs](https://docs.primefi.xyz/)

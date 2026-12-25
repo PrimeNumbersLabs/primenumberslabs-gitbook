@@ -1,11 +1,19 @@
-# How to Use the Staking Platform?
+# How to Use the Staking Platform
 
-In this section, we guide you through the process of using our staking platform. The staking platform is the main hub for you to interact with our revolutionary staking NFTs. Stake, merge, transfer, claim and burn are a few of the actions you can carry out on our staking platform. Check out our content below...
+| To manage | Go to |
+| --- | --- |
+| PRFI NFTs (Base) | [PrimeFi app, PRFI NFTs](https://app.primefi.xyz/prfi-nfts/overview) |
+| XDC staking NFTs and psXDC (XDC) | [PrimeStaking](https://primestaking.xyz/) |
 
-<mark style="color:purple;">**To read our guide on Medium click the link below...**</mark>
+## Actions for PRFI NFTs
 
-{% embed url="https://medium.com/@PrimeNumbersFi/using-the-prime-numbers-staking-platform-29c0e46243d3" %}
+| Action | What it does |
+| --- | --- |
+| **Stake** | Adds PRFI to the NFT and raises its level |
+| **Claim** | Claims the available rewards |
+| **Get Surplus** | Withdraws PRFI above 41,490 without a fee |
+| **Withdraw** | Withdraws PRFI with a 20% fee |
+| **Merge** | Combines two NFTs of the same rarity into one of the next rarity |
+| **Burn to Redeem** | Destroys the NFT and returns the PRFI inside. This can't be undone. |
 
-<mark style="color:purple;">**To watch our video tutorial on YouTube click the link below...**</mark>
-
-This link is still under construction.
+See [PRFI NFTs Staking Mechanics](prfi-staking-nfts/prfi-nfts-staking-mechanics.md).

@@ -6,7 +6,7 @@
 
 10M from the allocation is dedicated to rewarding PRFI NFT holders.&#x20;
 
-Each month, 100,000 PRFI is distributed as a reward to these holders.
+The published pool is 100,000 PRFI per month. Check the [app](https://app.primefi.xyz/prfi-nfts/overview) for the current pool.
 
 ### 2- Prime Numbers NFTs Royalties <a href="#id-6649" id="id-6649"></a>
 
@@ -16,10 +16,10 @@ The royalties percentage is set at 10%, which means 5% of the sales price of eac
 
 ### 3- PrimeFi <a href="#id-7896" id="id-7896"></a>
 
-Prime Numbers NFTs will receive 40% of PrimeFi profits.&#x20;
+A share of 40% of PrimeFi profits has been proposed for PRFI NFT holders. It is planned and **not active**.
 
 {% hint style="info" %}
-To be eligible for these rewards, you need to lock your NFT on PrimeFi for a period of time.
+The rules will be published before it starts. Until then, there is nothing to claim from this source.
 {% endhint %}
 
 ***
@@ -78,6 +78,3 @@ $$
 ### <mark style="color:blue;">Conclusion</mark>
 
 By applying these formulas, each NFT's reward is determined by its unique characteristics (rarity and level) and the assigned PRFI tokens. This dual approach ensures a balanced reward distribution that considers both the intrinsic qualities of the NFTs and the PRFI tokens allocated to them.
-
-
-

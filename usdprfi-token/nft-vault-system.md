@@ -1,39 +1,36 @@
 # NFT Vault System
 
-The NFT vault system is the core mechanism that connects $PRFI holders to ecosystem revenue. It works differently from standard staking, and that difference matters.
+PRFI is staked inside PRFI NFTs on Base. The NFT is the vault: the staked PRFI and its rewards stay with the NFT, so they move with it if you transfer or sell it.
 
-#### <mark style="color:purple;">How It Works</mark>
+## How it works
 
-1. You lock $PRFI inside a PRFI NFT. The NFT becomes a vault. Any $PRFI staked inside it begins accumulating rewards from all three ecosystem protocols.
-2.  The vault collects revenue from three sources.
+1. **Get a PRFI NFT** on [PrimePort](https://primeport.xyz/) or [OpenSea](https://opensea.io/collection/primenumbers-prfi-onft).
+2. **Stake PRFI** in it in the [PrimeFi app](https://app.primefi.xyz/prfi-nfts/overview).
+3. **Claim** your share of the available rewards.
 
-    * A share of PrimeFi borrowing fees (soon)
-    * A share of PrimeStaking rewards
-    * A share of PrimePort marketplace fees (1.5% secondary sales)
+## Levels
 
-    No NFT = no rewards. The staking contract distributes only to wallets holding a PRFI NFT with staked $PRFI inside.
-3. Your position is fully transferable. Because the stake lives inside the NFT, not in a separate staking contract tied to your wallet, you can transfer, sell, or trade your staked position on PrimePort at any time. The rewards accumulation moves with the NFT.
+An NFT's total multiplier sets its share of the rewards:
 
-***
+| Part | What sets it |
+| --- | --- |
+| **Base multiplier** | The rarity of the NFT. It doesn't change unless you merge. |
+| **Added multiplier** | The NFT's level, from 1 to 20. Staking more PRFI raises it. |
 
-#### <mark style="color:purple;">The Tier System</mark>
+The top level is reached at 41,490 PRFI. You can merge two NFTs of the same rarity into one of the next rarity.
 
-Staking more $PRFI inside your NFT raises its tier. Higher tiers unlock a larger share of the ecosystem revenue pool.
+## Where rewards come from
 
-| Tier | $PRFI Staked  | Revenue Share   |
-| ---- | ------------- | --------------- |
-| 1    | Base amount   | Standard share  |
-| 2    | Higher amount | Increased share |
-| 3    | Higher amount | Greater share   |
-| 4    | Higher amount | Premium share   |
-| 5    | Maximum       | Maximum share   |
+| Source | Status |
+| --- | --- |
+| PRFI staking pool, published as 100,000 PRFI per month | Active. Check the app for the current pool. |
+| PrimePort fees | Part of the marketplace fee is allocated to PRFI NFT holders |
+| PrimeFi fees | Planned, not active |
 
-\[Note for implementation: fill in exact tier thresholds from PrimeStaking docs]
+Rewards depend on the available pool and on how much others stake, so they are not guaranteed.
 
-Burning additional $PRFI also contributes to tier progression, creating deflationary pressure on the total supply over time.
+## Leaving
 
-***
+Withdrawing PRFI costs a 20% fee, which goes to the other holders. PRFI above 41,490 can be withdrawn without a fee. Burning the NFT returns the PRFI inside and destroys the NFT.
 
-#### <mark style="color:purple;">Why This Design?</mark>
-
-Most DeFi tokens offer staking rewards paid in the same token, creating sell pressure as stakers claim and sell. The PRFI NFT vault system distributes rewards from real protocol revenue (borrowing fees, marketplace fees, staking yields) rather than from token emissions. This means rewards are backed by actual economic activity, not by inflating the supply.
+See the [full mechanics](../the-ecosystem/nft-staking-reward-system/prfi-staking-nfts/prfi-nfts-staking-mechanics.md).

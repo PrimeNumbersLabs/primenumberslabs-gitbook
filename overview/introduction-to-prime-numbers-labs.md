@@ -1,40 +1,23 @@
 # What is Prime Numbers
 
-
-
-Prime Numbers is a **decentralized finance ecosystem** built on XDC Network and expanded across:
-
-* Hyperliquid
-* Base
-* Ethereum
-
-It consists of three live, audited protocols **PrimeFi, PrimeStaking, and PrimePort,** unified by the **$PRFI token**.
+Prime Numbers is a group of DeFi and NFT products built and run by **Prime Numbers Labs**, a team that started in 2021 on the XDC Network. Today the products run on XDC, Base and HyperEVM.
 
 <figure><img src="../.gitbook/assets/primenumberspreview.jpg" alt=""><figcaption></figcaption></figure>
 
-***
+## What we run
 
-### <mark style="color:purple;">Core Architecture</mark>
+* **PrimeFi:** lending and borrowing. v2 is withdraw-only, and v3 is planned for March 2027.
+* **StakeXDC:** liquid staking for the XDC Network.
+* **PrimeStaking:** our original XDC staking app, with the XDC staking NFTs.
+* **PrimePort:** an NFT marketplace on XDC and Base.
+* **PRFI NFTs:** NFTs on Base that hold staked PRFI.
 
-Each protocol serves a distinct function within the ecosystem:
+See [Ecosystem Overview](../the-ecosystem/ecosystem-overview.md) for how they connect.
 
-* **PrimeFi:** Omnichain lending and borrowing
-* **PrimeStaking:** Liquid staking and yield generation
-* **PrimePort:** NFT marketplace infrastructure
+## The PRFI token
 
-Together, they form a **closed-loop system** where:
+PRFI is on Ethereum, Arbitrum, Base, HyperEVM and XDC, with a supply capped at 100,000,000. See [Introduction to PRFI](../usdprfi-token/introduction-to-prfi.md).
 
-* Fees
-* Liquidity
-* Rewards
+## Audits
 
-flow between protocols and back to **$PRFI holders**.
-
-***
-
-### <mark style="color:purple;">Key Metrics</mark>
-
-* $10M+ in deployed TVL
-* Six audited contracts
-* Four supported chains
-* Live since 2021
+Independent reviewers have examined our contracts. An audit lowers risk but never removes it, so read the [reports](../security-and-audits/audits-prime-numbers-labs-ecosystem.md) before you use any protocol, including ours.

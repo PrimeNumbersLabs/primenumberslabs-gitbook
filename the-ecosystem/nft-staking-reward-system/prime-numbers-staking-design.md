@@ -1,7 +1,5 @@
 # Prime Numbers Staking Design
 
-<mark style="color:red;">**Note:**</mark> <mark style="color:red;"></mark><mark style="color:red;">Our NFTs are being migrated to a new network. Staking is paused during this migration, but you can still purchase NFTs on Primeport.</mark>
-
 ### <mark style="color:blue;">Smart-contracts:</mark>
 
 * PrimeDiamond: Implements a diamond contract model (following EIPs 2535 standards).
@@ -16,7 +14,7 @@
 
 * Upgradeability: The diamond protocol enhances the efficiency of contract upgrades.
 * Flexibility: This model enables associating multiple assets with a single address.
-* Security: Contracts can be suspended to mitigate risks in the event of identified vulnerabilities.
+* Security: Contracts can be suspended if a vulnerability is found. Upgrade and pause powers are held by administrators, which is a risk in itself.
 * User Convenience: Users can manage their NFTs seamlessly without transferring contracts anew, as all information is consolidated within the diamond contract.
 * Scalability: The contract is designed to incorporate additional features and functionalities without impacting the core protocol.<br>
 

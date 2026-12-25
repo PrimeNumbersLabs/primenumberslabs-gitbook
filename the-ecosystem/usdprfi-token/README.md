@@ -4,6 +4,4 @@ hidden: true
 
 # $PRFI Token
 
-## <mark style="color:purple;">**Introduction to $PRFI Token**</mark>
-
-The PrimeFi token ($PRFI) is the cornerstone utility token of the Prime Numbers Labs ecosystem. It plays a critical role in facilitating the ecosystem’s functionality, providing utility across various platforms and services within the network.
+This page has moved to [$PRFI Token](../../usdprfi-token/README.md).

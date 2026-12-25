@@ -1,56 +1,31 @@
 ---
-description: 2026. Scaling and Compliance
+description: What we are working on now
 ---
 
 # Current & Upcoming
 
-### <mark style="color:purple;">PrimeFi: Omnichain Lending & Borrowing</mark>
+_Last updated: 25 December 2026._
 
-* Upgrade of incentivized lending contracts
-* Launch of Prime Point System (PPS)
-* New interface modules
-* Referral program
+## Now: covering PrimeFi v2 deposits
 
-#### <mark style="color:purple;">Omnichain Expansion</mark>
+PrimeFi v2 closed to new deposits and borrows on 23 December 2026. Every repayment now goes back to depositors. We will cover every v2 deposit before v3 launches, and we will share regular progress updates.
 
-* Omnichain Collateral: use collateral on Chain A to borrow on Chains B/C
-* Omnichain Repay and new cross-chain utilities
-* Core contract integration with Aave v3
+## March 2027 (planned): PrimeFi v3
 
-#### <mark style="color:purple;">NFT Integration</mark>
+| What | Why it matters |
+| --- | --- |
+| **Aave v3.7** | A newer lending engine, replacing the Aave v2 fork |
+| **Supply and borrow caps** | A limit on every market |
+| **Multisig and timelock admin** | No single key controls the protocol, and changes are visible before they take effect |
+| **Hardened price oracles** | Prices decide borrowing limits and liquidations |
 
-* NFT integration within PrimeFi (Phase 1)
-* Targeted for Q4 2026
+v3 does not launch until v2 depositors are covered. You can try it now on [five testnets](https://docs.primefi.xyz/v3-market-family/primefi-v3-testnets). Read the [announcement](https://medium.primenumbers.xyz/primefi-is-moving-to-v3-and-coming-back-stronger-63ec4e55567b).
 
-***
+## Later, with no confirmed date
 
-#### <mark style="color:purple;">PrimeStaking: NFT Staking & Liquid Staking</mark>
+* A share of PrimeFi fees for PRFI NFT holders
+* Ecosystem NFTs used with PrimeFi lending positions
+* PRFI holder voting
+* Omnichain NFTs on PrimePort
 
-* New staking interface
-* Non-Human Custody (fully decentralized custody without human intervention)
-* Targeted for Q2 2026
-
-***
-
-#### <mark style="color:purple;">PrimePort: EVM NFT Marketplace</mark>
-
-* Integration of Omnichain NFTs (ONFT standard)&#x20;
-* Timeline:  Q1 2026
-
-***
-
-#### <mark style="color:purple;">Compliance & Regulation</mark>
-
-* VARA License application
-* Real-World Assets (RWAs) integration
-* Stablecoin launch (post-VARA License)
-
-***
-
-#### <mark style="color:purple;">Note</mark>
-
-All timelines are subject to adjustment based on:
-
-* Technical audits
-* Protocol dependencies
-* Partner integrations
+Plans can change, for example after an audit or when a partner changes something we depend on.

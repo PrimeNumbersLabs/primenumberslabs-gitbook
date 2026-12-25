@@ -2,9 +2,7 @@
 
 <figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
-The $PRFI supply is fixed at 100,000,000 tokens.&#x20;
-
-The allocation is structured to prioritize long-term ecosystem growth, community participation, and protocol liquidity, with no inflation mechanism after the initial distribution.
+The PRFI supply is capped at **100,000,000** across all networks. This is how it was allocated.
 
 ***
 
@@ -32,7 +30,7 @@ The allocation is structured to prioritize long-term ecosystem growth, community
 
 ***
 
-**4. Ecosystem Development (21.28%)**
+**4. Ecosystem Development (23.28%)**
 
 * **Tokens:** 23,280,000 PRFI
 * **Purpose:** Funds used to expand and strengthen the Prime Numbers Labs ecosystem.
@@ -59,7 +57,7 @@ The allocation is structured to prioritize long-term ecosystem growth, community
 
 * **Tokens:** 10,000,000 PRFI
 * **Purpose:** Allocated for staking programs to incentivize token holders to lock their PRFI tokens.
-* **Rationale:** Encourages token scarcity, stability, and user participation in the network.
+* **Rationale:** Encourages holders to take part in the network.
 
 ***
 
@@ -67,7 +65,7 @@ The allocation is structured to prioritize long-term ecosystem growth, community
 
 * **Tokens:** 20,000,000 PRFI
 * **Purpose:** Rewards liquidity providers for maintaining healthy liquidity pools for PRFI.
-* **Rationale:** Ensures smooth trading on decentralized exchanges, reducing slippage and volatility.
+* **Rationale:** Ensures smooth trading on decentralized exchanges, reducing slippage.
 
 ***
 
@@ -83,6 +81,6 @@ The allocation is structured to prioritize long-term ecosystem growth, community
 
 * **Tokens:** 5,000,000 PRFI
 * **Purpose:** Tokens reserved for market-making and providing liquidity on exchanges.
-* **Rationale:** Facilitates easy buying and selling of PRFI, ensuring a stable market.
+* **Rationale:** Makes it easier to buy and sell PRFI.
 
 ***

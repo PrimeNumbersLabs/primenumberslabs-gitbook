@@ -1,7 +1,3 @@
-# Primeport
+# PrimePort
 
-PrimePort is the **NFT marketplace of the Prime Numbers ecosystem**, and the primary secondary market for:
-
-* Staking positions
-* Ecosystem NFTs
-* Web3 domains on XDC
+PrimePort is our NFT marketplace on XDC and Base. The full documentation is at [docs.primeport.xyz](https://docs.primeport.xyz/).

@@ -2,7 +2,11 @@
 hidden: true
 ---
 
-# How to Bridge your $PRFI?
+# How to Bridge PRNT (old guide)
+
+{% hint style="warning" %}
+**PRNT is our old token, and PRFI replaced it.** This page is kept for reference only. Don't buy, bridge or approve PRNT because of it. See the [official PRFI addresses](smart-contract-addresses.md).
+{% endhint %}
 
 ## <mark style="color:purple;">Steps to Bridge Your PRNT Tokens to a Different Network</mark>
 

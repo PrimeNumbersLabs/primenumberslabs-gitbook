@@ -6,24 +6,19 @@
 
 In the first two years, 30% of the funds from the minting will be rewarded to the XDC Staking NFTs.
 
-### 2- Variable Rewards - Prime Finance <a href="#id-7896" id="id-7896"></a>
+### 2- Variable Rewards - PrimeFi <a href="#id-7896" id="id-7896"></a>
 
-XDC NFTs will receive 10% of Prime Finance profits.&#x20;
+A share of 10% of PrimeFi profits has been proposed for XDC NFT holders. It is planned and **not active**.
 
 {% hint style="warning" %}
-To be eligible for these rewards, you need to lock your NFT for a period of time on Prime Finance.
+The rules will be published before it starts. Until then, there is nothing to claim from this source.
 {% endhint %}
 
 ### 3.- XDC NFTs Masternodes Staking - Optional
 
-When your NFT reach the MAX LIMIT (100,000 psXDC staked inside the NFT), you can lock this NFT for 1 year for an additional 1.25% APY bonus (up to 6% total).&#x20;
+When your NFT reach the MAX LIMIT (100,000 psXDC staked inside the NFT), you can lock it for 1 year for an additional reward. Reward rates change and are not guaranteed, so check [PrimeStaking](https://primestaking.xyz/) for the current rate.
 
-The lock period will be one year. Reward will be montly paid to the NFT.
-
-{% hint style="success" %}
-Example: You have an NFT with 100,000 psXDC. And you lock it.\
-From the lock, you get ~6% APY on your staked psXDC
-{% endhint %}
+The lock period will be one year. Rewards are paid to the NFT monthly.
 
 ***
 
@@ -85,4 +80,3 @@ $$
 ### <mark style="color:blue;">Conclusion</mark>
 
 By applying these formulas, each NFT's reward is determined by its unique characteristics (rarity and level) and the assigned XDC tokens. This dual approach ensures a balanced reward distribution that considers both the intrinsic qualities of the NFTs and the psXDC tokens allocated to them.
-
