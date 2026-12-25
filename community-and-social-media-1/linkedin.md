@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # LinkedIn
 
 One the boring socials but essential!\

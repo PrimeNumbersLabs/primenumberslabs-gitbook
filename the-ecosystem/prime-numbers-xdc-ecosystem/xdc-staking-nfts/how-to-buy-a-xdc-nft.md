@@ -18,7 +18,7 @@ Before purchasing, ensure your wallet has sufficient XDC tokens. You can buy XDC
 
 Connect your wallet to PrimePort, find the NFT you want, and click 'Buy'. Agree to the Terms of Service, confirm the transaction, and wait for the process to complete. After the purchase, you can check your NFT in the 'My Profile' section of PrimePort.
 
-Congratulations! You are now the owner of an XDC Staking NFT. Start the staking process to maximize your rewards within the Prime Numbers Labs ecosystem.
+Congratulations! You are now the owner of an XDC Staking NFT. You can manage it on [PrimeStaking](https://primestaking.xyz/).
 
 ***
 

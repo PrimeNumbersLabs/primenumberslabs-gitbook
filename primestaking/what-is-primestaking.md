@@ -1,34 +1,20 @@
 # What is PrimeStaking
 
-PrimeStaking is a **non-custodial liquid staking protocol** built on the **XDC Network**.
+Running an XDC masternode takes 10,000,000 XDC. PrimeStaking pools XDC from many people, so anyone can take part in masternode staking with a smaller amount.
 
-It solves the core problem that led to the creation of Prime Numbers:
+## What you can do
 
-> Native XDC staking requires **10,000,000 XDC** (\~$300,000) to run a masternode, along with a **1-month unbonding period**.
+* Stake XDC and receive **psXDC**, a token that represents your share of the staked XDC
+* Hold psXDC inside an **XDC staking NFT**
+* Request a withdrawal to turn psXDC back into XDC
 
-***
+## Before you stake
 
-#### <mark style="color:purple;">The Solution</mark>
+* Staking rewards change and are not guaranteed.
+* Withdrawals depend on the XDC available in the protocol and on XDC masternode unlock times, so they can take time.
+* The contracts were reviewed by QuillAudits in April 2025. See [the reports](../security-and-audits/audits-prime-numbers-labs-ecosystem.md).
 
-PrimeStaking makes XDC staking:
+## Links
 
-* Accessible to **any capital size**
-* Free of **minimum requirements**
-* Without **lockup periods**
-* Fully **liquid at all times**
-
-***
-
-#### <mark style="color:purple;">Key Metrics</mark>
-
-* **$6.25M TVL** (DefiLlama verified)
-* **Audited by QuillAudits**
-* **Largest staking protocol on XDC Network**
-
-***
-
-#### <mark style="color:purple;">Get Started</mark>
-
-[→ **Launch PrimeStaking**](https://primestaking.xyz/)
-
-[→ **Full Technical Documentation**](https://docs.primestaking.xyz/)<br>
+* App: [primestaking.xyz](https://primestaking.xyz/)
+* Docs: [docs.primestaking.xyz](https://docs.primestaking.xyz/)

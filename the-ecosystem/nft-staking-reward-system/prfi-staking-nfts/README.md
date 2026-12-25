@@ -4,7 +4,7 @@
 
 Our Prime Numbers NFT collection consists of 4,111 unique digital assets, including 4,096 generative NFTs and 15 handmade masterpieces. Each NFT in this collection is designed to offer both aesthetic value and financial utility within the Prime Numbers Labs ecosystem.
 
-During the PRFI Staking NFT minting period, only 2,333 NFTs were minted—half of the original intended supply. This early reduction in supply has significantly increased the value of the NFTs currently in circulation.&#x20;
+During the PRFI Staking NFT minting period, only 2,333 NFTs were minted—half of the original intended supply. After merges and burns, 1,788 were in circulation on 25 December 2026.
 
 <figure><img src="../../../.gitbook/assets/PRFINFTS.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ PRFI ONFTs live on **Base** (Ethereum L2). They are omnichain-capable via LayerZ
 | **Standard** | ERC-721 (ONFT via LayerZero) |
 | **Marketplace** | [OpenSea](https://opensea.io/collection/primenumbers-prfi-onft) and [PrimePort](https://primeport.xyz) |
 
-For full staking documentation, see [PrimeStaking Docs](https://docs.primestaking.xyz/products/prfi-staking-nfts).
+For full staking documentation, see the [PrimeFi docs](https://docs.primefi.xyz/rewards-and-tokens/prfi-staking).
 
 ### <mark style="color:blue;">Handmade Prime Numbers NFTs</mark>
 

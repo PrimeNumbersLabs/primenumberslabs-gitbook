@@ -1,14 +1,17 @@
 # PrimeFi & The Ecosystem
 
-PrimeFi is the primary fee-generating protocol in the Prime Numbers ecosystem. Its connection to $PRFI and the broader ecosystem works on three levels:
+## Today
 
-Revenue sharing A share of PrimeFi borrowing fees flows directly to PRFI NFT holders. The exact split is governed by DAO vote and maintained in the Ecosystem Fees section.
+* **PRFI rewards:** rewards on v2 deposits and borrows ended on 2 October 2026. PRFI already earned keeps vesting.
+* **pLP:** locked PRFI liquidity still shares PrimeFi platform fees. See the [pLP docs](https://docs.primefi.xyz/product/prime-liquidity-provider-plp).
+* **PRFI NFTs:** staking runs in the [PrimeFi app](https://app.primefi.xyz/prfi-nfts/overview), separately from the lending markets.
 
-$PRFI utility inside PrimeFi $PRFI holders who lock their tokens gain access to:
+## Planned
 
-* Governance votes on LTV ratios, new chains, and risk parameters (soon)
-* Additional $PRFI emissions for active supply and borrow participation
-* Tiered analytics and portfolio health tools
-* Institutional-grade risk simulations
+These are planned and not active. They have no confirmed date.
 
-NFT integration (upcoming) Phase 1 of NFT utility within PrimeFi is targeted for Q2-Q3 2026, enabling ecosystem NFTs to interact directly with lending positions.
+* A share of PrimeFi fees for PRFI NFT holders
+* Ecosystem NFTs used with lending positions
+* PRFI holder voting on PrimeFi settings
+
+PRFI rewards on PrimeFi v3 are planned to be earned and claimed on each chain. You can try this on the [v3 testnets](https://docs.primefi.xyz/v3-market-family/primefi-v3-testnets).

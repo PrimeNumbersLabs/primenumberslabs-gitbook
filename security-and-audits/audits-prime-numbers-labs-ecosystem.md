@@ -1,12 +1,12 @@
 # Audits - Prime Numbers Ecosystem
 
-> Last updated: Feb 2026
+> Last updated: 25 December 2026
 
 ***
 
 ### <mark style="color:purple;">Overview</mark>
 
-Independent audits safeguard the ecosystem’s **security**, **transparency**, and **community trust**. Every Prime Numbers component undergoes a thorough review both before and after deployment.
+Each review covers specific code at a specific date. It does not cover later changes, and it does not guarantee that a contract has no vulnerabilities.
 
 ***
 
@@ -23,22 +23,6 @@ Independent audits safeguard the ecosystem’s **security**, **transparency**, a
 
 ***
 
-### <mark style="color:purple;">Published reports</mark>
+### <mark style="color:purple;">PrimeFi</mark>
 
-| Module                        | Auditor        | Date        | Link        |
-| ----------------------------- | -------------- | ----------- | ----------- |
-| **PRFI Token Contract**       | QuillAudits    | 24 Apr 2025 | Leaderboard |
-| **XDC Staking Contract**      | QuillAudits    | 24 Apr 2025 | Leaderboard |
-| **PrimeFi (pre-audit)**       | Gerard Persoon | Feb 2025    | Leaderboard |
-| **PrimeFi (smart contracts)** | PeckShield     | May 2025    | Leaderboard |
-| **PrimeFi – AI audit**        | QuillAudits    | Jun 2025    | Leaderboard |
-
-***
-
-### <mark style="color:purple;">Audits in progress</mark>
-
-| Module                      | Auditor     | Status      | Notes   |
-| --------------------------- | ----------- | ----------- | ------- |
-| **PrimeFi (reward system)** | QuillAudits | In progress | Ongoing |
-
-_Last updated: Feb 2026._
+The PrimeFi audits above cover v2 code from 2025. v2 was later hit by bad debt and exploits, and it has been [withdraw-only](https://docs.primefi.xyz/security/market-status) since 23 December 2026. The [PrimeFi audits page](https://docs.primefi.xyz/reference/audits) explains the scope of each review.

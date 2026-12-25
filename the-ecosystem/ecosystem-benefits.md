@@ -1,78 +1,23 @@
-# Ecosystem Benefits
+# How the Products Connect
 
-The Prime Numbers ecosystem is designed so that **participation in any single protocol benefits holders across the entire system**.
+Each product works on its own. These are the links between them today.
 
-***
+| Link | How it works |
+| --- | --- |
+| **PRFI and PRFI NFTs** | Stake PRFI inside a PRFI NFT on Base to share the PRFI staking rewards. |
+| **psXDC and XDC staking NFTs** | XDC staking NFTs hold psXDC from PrimeStaking. |
+| **PrimePort and the staking NFTs** | Staking NFTs can be bought and sold like any other NFT. The staked tokens move with the NFT. |
+| **PrimePort fees** | Part of the marketplace fee is allocated to NFT holders. See [PrimePort fees](ecosystem-fees/ecosystem-fees-3.md). |
+| **PRFI across networks** | PRFI uses LayerZero's omnichain token standard, so it moves between networks without a wrapped version. |
 
-#### <mark style="color:purple;">Higher Yield & Rewards</mark>
+## Planned
 
-Every protocol within the ecosystem generates fees.
+These links are planned and not active. They have no confirmed date.
 
-* A defined share of those fees flows directly to **PRFI NFT holders**
-* Returns scale as the ecosystem grows
-* Yield compounds across multiple revenue sources
+* A share of PrimeFi fees for PRFI NFT holders
+* PRFI and staking NFTs as collateral on PrimeFi
+* PRFI holder voting
 
-***
+## Before you use any product
 
-#### <mark style="color:purple;">Omnichain Access</mark>
-
-Built on LayerZero, the ecosystem operates across:
-
-* XDC
-* Hyperliquid
-* Base
-* Ethereum
-
-Users can:
-
-* Move assets across chains
-* Manage collateral seamlessly
-* Access yield without wrapped tokens or centralized bridges
-
-***
-
-#### <mark style="color:purple;">Liquid Positions</mark>
-
-PrimeStaking introduces **psXDC**, a liquid derivative of staked XDC.
-
-* Staking positions are held inside NFTs
-* Positions can be:
-  * Transferred
-  * Traded on PrimePort
-  * Used as collateral in PrimeFi
-
-All while continuing to generate yield.
-
-***
-
-#### <mark style="color:purple;">Security First</mark>
-
-All core contracts undergo independent audits before mainnet deployment.
-
-Prime Numbers works with:
-
-* QuillAudits
-* PeckShield
-* Nethermind Security
-
-Additionally:
-
-* Active Immunefi bug bounty program
-* Continuous monitoring and upgrades
-
-[→ See full audit list](https://docs.primenumbers.xyz/security-and-audits/audits-prime-numbers-labs-ecosystem)
-
-***
-
-#### <mark style="color:purple;">DAO Governance (soon)</mark>
-
-$PRFI holders participate in protocol governance.
-
-They can vote on:
-
-* Protocol parameters
-* Fee structures
-* New asset listings
-* Treasury decisions
-
-Voting power is proportional to the amount of **$PRFI held**.
+Smart contracts, price feeds and cross-chain messages can fail, and token prices can fall. Rewards change and are not guaranteed. Read the [audit reports](../security-and-audits/audits-prime-numbers-labs-ecosystem.md), and check that you are using an [official contract address](../usdprfi-token/smart-contract-addresses.md).

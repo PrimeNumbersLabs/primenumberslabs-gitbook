@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Medium
 
 Our Medium Platform [https://medium.primenumbers.xyz/](https://medium.primenumbers.xyz/)

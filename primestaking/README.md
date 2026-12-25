@@ -1,6 +1,3 @@
 # PrimeStaking
 
-PrimeStaking is the liquid staking protocol of the Prime Numbers ecosystem.
-
-\
-Stake XDC, stay liquid, and earn yield, all inside a transferable NFT vault.
+PrimeStaking is our original XDC staking app, and the home of the XDC staking NFTs. The full documentation is at [docs.primestaking.xyz](https://docs.primestaking.xyz/).

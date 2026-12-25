@@ -1,0 +1,9 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  community-and-social-media-1/discord: community-and-social-media/links.md
+  community-and-social-media-1/discourse-community-platform: community-and-social-media/links.md

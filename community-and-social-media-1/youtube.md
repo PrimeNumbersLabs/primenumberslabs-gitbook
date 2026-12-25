@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Youtube
 
 Our YouTube channel [https://www.youtube.com/@PrimeNumbersLabs](https://www.youtube.com/@PrimeNumbersLabs)

@@ -1,8 +1,6 @@
 # PRFI NFTs Staking Mechanics
 
-## <mark style="color:purple;">Understanding PRFI Staking NFTs: Maximizing Your Rewards</mark>
-
-Prime Numbers Labs introduces a revolutionary staking system where your $PRFI tokens can be staked inside NFTs, allowing you to earn various rewards. Here’s how it works:
+You can stake PRFI inside a PRFI NFT to share the available rewards. Rewards depend on the pool and on how much others stake, so they are not guaranteed.
 
 ***
 
@@ -10,15 +8,15 @@ Prime Numbers Labs introduces a revolutionary staking system where your $PRFI to
 
 1. **Stake Your PRFI Tokens:**&#x20;
 
-* Stake PRFI tokens inside an NFT to imbue it with value and start earning rewards. The NFT’s value and rewards potential grow over time as it levels up.
+* Stake PRFI inside an NFT to share the available rewards. Staking more raises its level.
 
 2. **Earn Multiple Rewards:**
 
 * **PRFI Rewards Pool:** Earn monthly rewards from the PRFI rewards pool.
 * **NFT Royalties:** Receive a share of NFT royalties from the PrimePort marketplace.
-* **PrimeFi Profits:** Enjoy 40% of the profits from PrimeFi our lending and borrowing protocol.
+* **PrimeFi fees:** A share of PrimeFi fees is planned and not active.
 
-3. **Increase NFT Value:**
+3. **Raise the multiplier:**
 
 * **Base Multiplier:** Each NFT has a base multiplier based on its rarity, which determines its initial rewards.
 
@@ -41,8 +39,8 @@ Prime Numbers Labs introduces a revolutionary staking system where your $PRFI to
 * **Withdraw PRFI:** Withdraw PRFI tokens with a 20% fee, which is redistributed to other NFT holders.
 * **Claim PRFI:** Claim monthly rewards on the last day of each month.
 * **Sell:** List your NFT for sale on PrimePort or start an auction.
-* **Merge NFTs:** Combine two NFTs of the same rarity to create a higher rarity NFT, increasing its earning potential.
+* **Merge NFTs:** Combine two NFTs of the same rarity to create a higher rarity NFT.
 
 ### <mark style="color:blue;">Rewards and Growth</mark>
 
-As your NFT levels up, you earn a larger share of the rewards pool. Staking rewards are available at the end of each month and contribute to leveling up your NFT, enhancing its value and the rewards it generates.
+A higher level gives your NFT a larger share of the available rewards. It does not guarantee an amount, or a higher price for the NFT.

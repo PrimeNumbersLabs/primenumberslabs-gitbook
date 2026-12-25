@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # $PRFI Tokenomics
 
 <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
@@ -30,7 +34,7 @@ The PRFI token supply is capped at **100,000,000**, and its allocation is distri
 
 ***
 
-**4. Ecosystem Development (21.28%)**
+**4. Ecosystem Development (23.28%)**
 
 * **Tokens:** 23,280,000 PRFI
 * **Purpose:** Funds used to expand and strengthen the Prime Numbers Labs ecosystem.
@@ -57,7 +61,7 @@ The PRFI token supply is capped at **100,000,000**, and its allocation is distri
 
 * **Tokens:** 10,000,000 PRFI
 * **Purpose:** Allocated for staking programs to incentivize token holders to lock their PRFI tokens.
-* **Rationale:** Encourages token scarcity, stability, and user participation in the network.
+* **Rationale:** Encourages holders to take part in the network.
 
 ***
 
@@ -65,7 +69,7 @@ The PRFI token supply is capped at **100,000,000**, and its allocation is distri
 
 * **Tokens:** 20,000,000 PRFI
 * **Purpose:** Rewards liquidity providers for maintaining healthy liquidity pools for PRFI.
-* **Rationale:** Ensures smooth trading on decentralized exchanges, reducing slippage and volatility.
+* **Rationale:** Ensures smooth trading on decentralized exchanges, reducing slippage.
 
 ***
 
@@ -81,6 +85,6 @@ The PRFI token supply is capped at **100,000,000**, and its allocation is distri
 
 * **Tokens:** 5,000,000 PRFI
 * **Purpose:** Tokens reserved for market-making and providing liquidity on exchanges.
-* **Rationale:** Facilitates easy buying and selling of PRFI, ensuring a stable market.
+* **Rationale:** Makes it easier to buy and sell PRFI.
 
 ***

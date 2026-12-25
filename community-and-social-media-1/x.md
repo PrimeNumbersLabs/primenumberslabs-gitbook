@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # X
 
 Follow us on X Prime Numbers Labs; we always publish the official announcements there. Engage with the community and enjoy informative posts.&#x20;

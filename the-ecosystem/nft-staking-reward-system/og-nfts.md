@@ -1,6 +1,8 @@
 # OG NFTs
 
-<mark style="color:red;">**Note:**</mark> <mark style="color:red;"></mark><mark style="color:red;">Our NFTs are being migrated to a new network. Staking is paused during this migration, but you can still purchase NFTs on Primeport.</mark>
+{% hint style="info" %}
+This page describes the original OG NFT presale. PRNT was later replaced by PRFI. PRFI NFTs now live on Base. See [PRFI Staking NFTs](prfi-staking-nfts/README.md).
+{% endhint %}
 
 ## <mark style="color:purple;">Introduction to OG NFTs</mark>
 
@@ -18,5 +20,4 @@ Unlike standard generative NFTs, the OG NFTs had a multiplier directly linked to
 
 ### <mark style="color:blue;">A Rare and Valuable Asset</mark>
 
-OG NFTs were minted only once, and no more will ever be created, making them a truly rare and valuable asset within the Prime Numbers ecosystem. They not only serve as a badge of honor for early supporters but also offer substantial rewards, making them a prized possession for any holder.
-
+OG NFTs were minted only once, and no more will ever be created, making them a truly rare and valuable asset within the Prime Numbers ecosystem. They recognise the early supporters of the project.

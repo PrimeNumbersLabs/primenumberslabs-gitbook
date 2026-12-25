@@ -4,6 +4,10 @@ hidden: true
 
 # $PRNT Smart Contracts
 
+{% hint style="warning" %}
+**PRNT is our old token, and PRFI replaced it.** This page is kept for reference only. Don't buy, bridge or approve PRNT because of it. See the [official PRFI addresses](../../usdprfi-token/smart-contract-addresses.md).
+{% endhint %}
+
 If you want to bridge across networks, use: [**https://bridge.wanchain.org/**](https://bridge.wanchain.org/)&#x20;
 
 {% tabs %}

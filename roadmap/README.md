@@ -1,3 +1,4 @@
 # Roadmap
 
-What we've built since 2021, where we are today, and what's coming next.
+* [Past Development](past-development.md): what we have built since 2021
+* [Current & Upcoming](current-and-upcoming.md): what we are working on now

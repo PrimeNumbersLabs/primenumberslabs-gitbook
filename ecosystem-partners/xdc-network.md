@@ -7,7 +7,7 @@ description: Initial Network
 <mark style="color:purple;">**XDC NETWORK:**</mark> \ <mark style="color:purple;">**Partnership Between XDC Network and Prime Numbers Labs**</mark>
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
-<figure><img src="../../.gitbook/assets/XDC-Primary-Color-Logo.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/XDC-Primary-Color-Logo.png" alt=""><figcaption></figcaption></figure>
 
 In the ever-evolving world of blockchain and cryptocurrency, partnerships are pivotal for growth, innovation, and expansion. One significant partnership occurred earlier this year between the XDC Network and Prime Numbers Labs. Here's a detailed look into this collaboration:
 

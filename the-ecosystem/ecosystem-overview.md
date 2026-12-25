@@ -1,59 +1,54 @@
 # Ecosystem Overview
 
-The Prime Numbers ecosystem is built around **three core protocols** that reinforce each other.
+| Product | What it does | Status |
+| --- | --- | --- |
+| [PrimeFi v2](https://app.primefi.xyz/) | Lending on Base, HyperEVM and XDC | Withdraw-only since 23 December 2026 |
+| PrimeFi v3 | The next version of PrimeFi, built on Aave v3.7 | Planned for March 2027, [on testnet now](https://docs.primefi.xyz/v3-market-family/primefi-v3-testnets) |
+| [StakeXDC](https://stakexdc.com/) | Liquid staking for the XDC Network | Live |
+| [PrimeStaking](https://primestaking.xyz/) | Our original XDC staking app, and the home of the XDC staking NFTs | Live |
+| [PrimePort](https://primeport.xyz/) | NFT marketplace on XDC and Base | Live |
+| [PRFI NFTs](https://app.primefi.xyz/prfi-nfts/overview) | Stake PRFI inside an NFT on Base | Live |
 
-No protocol operates in isolation, **fees, liquidity, and rewards flow between all three**, ultimately returning value to **$PRFI holders**.
+_Last updated: 25 December 2026._
 
-***
+## PrimeFi: lending and borrowing
 
-#### <mark style="color:purple;">PrimeFi: Omnichain Lending & Borrowing</mark>
+Depositors earn interest that borrowers pay, and every loan is over-collateralised.
 
-PrimeFi enables users to deposit collateral and borrow assets across multiple chains.
+{% hint style="warning" %}
+**PrimeFi v2 has been withdraw-only since 23 December 2026.** You can withdraw what is available and repay at any time. New deposits and borrows open again with PrimeFi v3, planned for March 2027. We will cover every v2 deposit before v3 launches. See [Market Status](https://docs.primefi.xyz/security/market-status).
+{% endhint %}
 
-* Cross-chain lending and borrowing
-* Available on XDC, Hyperliquid, and Base
-* A share of borrowing fees flows to PRFI NFT holders
+[PrimeFi docs](https://docs.primefi.xyz/)
 
-→ Full documentation: [https://docs.primefi.xyz](https://docs.primefi.xyz/)
+## StakeXDC: liquid staking
 
-***
+Liquid staking for the XDC Network. Withdrawals join a public queue and can take time.
 
-#### <mark style="color:purple;">PrimeStaking: Liquid Staking & NFT Vaults</mark>
+[StakeXDC docs](https://docs.stakexdc.com/)
 
-PrimeStaking allows users to stake XDC while maintaining liquidity.
+## PrimeStaking: XDC staking and staking NFTs
 
-* Receive psXDC at a 1:1 ratio
-* Staking positions are wrapped into NFTs
-* Positions are transferable and tradable
-* A share of staking rewards flows to PRFI NFT holders
+Our original XDC staking app. psXDC represents XDC staked through PrimeStaking, and the XDC staking NFTs hold psXDC.
 
-→ Full documentation: [https://docs.primestaking.xyz](https://docs.primestaking.xyz/)
+[PrimeStaking docs](https://docs.primestaking.xyz/)
 
-***
+## PrimePort: NFT marketplace
 
-#### <mark style="color:purple;">PrimePort: NFT Marketplace</mark>
+Create, buy, sell and auction NFTs on XDC and Base, including the staking NFTs. PrimePort charges 1.5% on secondary sales.
 
-PrimePort is the marketplace layer of the ecosystem.
+[PrimePort docs](https://docs.primeport.xyz/)
 
-* Create, buy, sell, and auction NFTs across EVM chains
-* Secondary market for staking positions
-* 1.5% fee on secondary sales
+## PRFI: the token
 
-A portion of marketplace fees flows to PRFI NFT holders.
+PRFI can be staked inside PRFI NFTs on Base and moved between five networks. See [$PRFI Token](../usdprfi-token/README.md).
 
-→ Full documentation: [PrimePort Docs](https://docs.primeport.xyz/)
+## Retired products
 
-***
+We no longer run these products. We still own the software.
 
-#### <mark style="color:purple;">$PRFI: The Ecosystem Token</mark>
-
-$PRFI is the **utility and governance token** that connects all protocols.
-
-* Staked inside PRFI NFTs
-* Grants access to ecosystem revenue
-* Receives a share of fees from:
-  * PrimeFi
-  * PrimeStaking
-  * PrimePort
-
-More details in the [**$PRFI Token** section.](https://docs.primenumbers.xyz/usdprfi-token)
+| Product | What it was |
+| --- | --- |
+| **XDC Markets** | Provably fair games and prediction markets on XDC |
+| **PrimeXDC Nodes** | A monitoring dashboard for XDC masternodes |
+| **PrimeXDC Wallet** | A self-custody mobile wallet for XDC. If you used it, read the [notice](https://wallet.primexdc.com/). |
